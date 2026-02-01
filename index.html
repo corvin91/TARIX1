@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Buxoro amirligi | Tarix loyihasi</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html{scroll-behavior:smooth}
+
+    /* animatsiya */
+    .fade{
+      opacity:0;
+      transform:translateY(40px);
+      transition:all .7s ease;
+    }
+    .fade.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    /* card hover */
+    .card{
+      transition:all .3s ease;
+    }
+    .card:hover{
+      transform:translateY(-8px) scale(1.02);
+      box-shadow:0 20px 40px rgba(0,0,0,.15);
+    }
+
+    /* progress bar */
+    #progress{
+      position:fixed;
+      top:0;
+      left:0;
+      height:5px;
+      background:#2563eb;
+      width:0%;
+      z-index:100;
+    }
+  </style>
+</head>
+
+
+<body class="bg-gradient-to-br from-blue-100 via-white to-blue-200 text-gray-800">
+
+
+<div id="progress"></div>
+
+<!-- NAVBAR -->
+<nav class="fixed w-full bg-blue-700 text-white shadow-lg z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <h1 class="font-bold text-xl">📘 Tarix loyihasi</h1>
+
+    <div class="hidden md:flex gap-5 text-sm">
+      <a href="#kirish">Kirish</a>
+      <a href="#buxoro">Tarix</a>
+      <a href="#iqtisod">Iqtisod</a>
+      <a href="#madaniyat">Madaniyat</a>
+      <a href="#taqqoslash">Taqqoslash</a>
+      <a href="#xulosa">Xulosa</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- HERO -->
+<section class="min-h-screen flex flex-col justify-center items-center text-center pt-20 fade">
+  <h2 class="text-5xl font-bold text-blue-800 mb-6">
+    Buxoro amirligi
+  </h2>
+
+  <p class="max-w-2xl text-lg mb-6">
+    So‘nggi o‘rta asr davlatlari taraqqiyoti va tanazzuli sabablari,
+    Rossiya imperiyasi bilan tarixiy taqqoslash
+  </p>
+
+  <button onclick="scrollToSection('kirish')"
+    class="bg-blue-600 text-white px-8 py-3 rounded-xl hover:bg-blue-800">
+    Boshlash ↓
+  </button>
+</section>
+
+
+
+<div class="max-w-6xl mx-auto px-6 space-y-24 pb-24">
+
+<!-- KIRISH -->
+<section id="kirish" class="fade">
+  <h3 class="text-3xl font-bold text-blue-700 mb-6">Kirish</h3>
+
+  <div class="card bg-white p-8 rounded-2xl">
+    <p class="mb-4">
+      Ushbu loyiha ishining maqsadi Buxoro amirligining siyosiy, iqtisodiy
+      va madaniy rivojlanishini o‘rganish, uning taraqqiyot va tanazzul
+      sabablarini tahlil qilish hamda Rossiya imperiyasi bilan taqqoslashdir.
+    </p>
+
+    <p>
+      Tarixni bilish bugungi kundagi davlat taraqqiyoti uchun muhim saboq beradi.
+      O‘tmishdagi xatolarni takrorlamaslik va ijobiy tajribalarni davom ettirish
+      uchun tarixiy bilim zarur hisoblanadi.
+    </p>
+  </div>
+</section>
+
+
+
+<!-- TARIX -->
+<section id="buxoro" class="fade">
+  <h3 class="text-3xl font-bold text-blue-700 mb-6">Buxoro amirligi tarixi</h3>
+
+  <div class="grid md:grid-cols-2 gap-6">
+
+    <div class="card bg-white p-6 rounded-2xl">
+      <h4 class="font-bold mb-3">Tashkil topishi</h4>
+      <p>
+        Buxoro amirligi XVIII asrda Mang‘itlar sulolasi tomonidan tashkil etildi.
+        Amir davlatning oliy hukmdori bo‘lib, barcha hokimiyat uning qo‘lida jamlangan.
+      </p>
+
+      <a href="https://uz.wikipedia.org/wiki/Buxoro_amirligi"
+         target="_blank"
+         class="text-blue-600 hover:underline">
+        Wikipedia →
+      </a>
+    </div>
+
+    <div class="card bg-white p-6 rounded-2xl">
+      <h4 class="font-bold mb-3">Siyosiy tuzum</h4>
+      <p>
+        Davlat mutlaq monarxiya shaklida boshqarilgan. Beklar va amaldorlar
+        amirga bo‘ysungan. Markazlashgan boshqaruv ba’zan islohotlarning
+        sekinlashishiga sabab bo‘lgan.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- IQTISOD -->
+<section id="iqtisod" class="fade">
+  <h3 class="text-3xl font-bold text-blue-700 mb-6">Iqtisodiy hayot</h3>
+
+  <div class="grid md:grid-cols-3 gap-6">
+
+    <div class="card bg-white p-6 rounded-2xl">
+      🌾 <b>Dehqonchilik</b><br>
+      Sug‘orish tizimlari orqali paxta, bug‘doy va sabzavot yetishtirilgan.
+    </div>
+
+    <div class="card bg-white p-6 rounded-2xl">
+      🧵 <b>Hunarmandchilik</b><br>
+      Gilam, ipak, kulolchilik va misgarlik rivojlangan.
+    </div>
+
+    <div class="card bg-white p-6 rounded-2xl">
+      🚚 <b>Savdo</b><br>
+      Karvon yo‘llari orqali Xiva, Qo‘qon va Rossiya bilan savdo olib borilgan.
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- MADANIYAT -->
+<section id="madaniyat" class="fade">
+  <h3 class="text-3xl font-bold text-blue-700 mb-6">Madaniyat va ilm-fan</h3>
+
+  <div class="card bg-white p-8 rounded-2xl">
+    <p class="mb-4">
+      Buxoro shahri “Islom madaniyati markazi” sifatida mashhur bo‘lgan.
+      Madrasalar, masjidlar, kutubxonalar faoliyat yuritgan.
+      Ko‘plab olimlar va ulamolar yetishib chiqqan.
+    </p>
+
+    <a href="https://uz.wikipedia.org/wiki/Buxoro"
+       target="_blank"
+       class="text-blue-600 hover:underline">
+       Buxoro shahri haqida →
+    </a>
+  </div>
+</section>
+
+
+
+<!-- TAQQOSLASH -->
+<section id="taqqoslash" class="fade">
+  <h3 class="text-3xl font-bold text-blue-700 mb-6">Rossiya imperiyasi bilan taqqoslash</h3>
+
+  <div class="overflow-x-auto bg-white rounded-2xl shadow-xl p-6">
+    <table class="w-full text-center">
+      <thead class="bg-blue-600 text-white">
+        <tr>
+          <th class="p-3">Soha</th>
+          <th>Buxoro</th>
+          <th>Rossiya</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border"><td>Sanoat</td><td>Kam</td><td>Kuchli</td></tr>
+        <tr class="border"><td>Harbiy</td><td>Zaif</td><td>Zamonaviy</td></tr>
+        <tr class="border"><td>Texnika</td><td>Eskicha</td><td>Rivojlangan</td></tr>
+      </tbody>
+    </table>
+
+    <a href="https://uz.wikipedia.org/wiki/Rossiya_imperiyasi"
+       target="_blank"
+       class="text-blue-600 hover:underline mt-4 inline-block">
+       Rossiya imperiyasi →
+    </a>
+  </div>
+</section>
+
+
+
+<!-- XULOSA -->
+<section id="xulosa" class="fade">
+  <h3 class="text-3xl font-bold text-blue-700 mb-6">Xulosa</h3>
+
+  <div class="card bg-white p-8 rounded-2xl">
+    <p>
+      Buxoro amirligi boy tarix va madaniyatga ega bo‘lsa-da,
+      zamonaviy texnika va islohotlarning yetishmasligi sababli
+      Rossiya imperiyasidan orqada qolgan. Tarix bizga rivojlanish
+      uchun ta’lim, fan va texnologiya muhim ekanini ko‘rsatadi.
+    </p>
+  </div>
+</section>
+
+</div>
+
+
+
+<footer class="bg-blue-700 text-white text-center p-4">
+  © 2026 Tarix loyihasi
+</footer>
+
+
+
+<!-- JS -->
+<script>
+  function scrollToSection(id){
+    document.getElementById(id).scrollIntoView({behavior:'smooth'});
+  }
+
+  /* fade animatsiya */
+  const faders = document.querySelectorAll('.fade');
+  const observer = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting) e.target.classList.add('show');
+    });
+  });
+  faders.forEach(el=>observer.observe(el));
+
+  /* progress bar */
+  window.onscroll = () => {
+    const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+    const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    const scrolled = (winScroll / height) * 100;
+    document.getElementById("progress").style.width = scrolled + "%";
+  };
+</script>
+<!-- index.html ichida body tagi oxirida -->
+<!-- index.html oxirida, body oxirida -->
+<audio id="bgMusic" autoplay loop>
+  <source src="./audio/qisqaroq.m4a" type="audio/mpeg">
+</audio>
+
+<script>
+  const audio = document.getElementById('bgMusic');
+
+  // Sahifa refresh bo'lsa ham musiqa avtomatik davom etadi
+  // (brauzer autoplay policy ruxsat berayotgan bo'lsa)
+  window.addEventListener('DOMContentLoaded', () => {
+    audio.play().catch(() => {
+      console.log('Autoplay ruxsat berilmadi, foydalanuvchi tugma bosishi kerak.');
+    });
+  });
+
+  // Play/pause tugmasi (ixtiyoriy)
+  function toggleMusic() {
+    if(audio.paused) {
+      audio.play();
+    } else {
+      audio.pause();
+    }
+  }
+</script>
+
+</body>
+</html>
